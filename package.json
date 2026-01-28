@@ -22,7 +22,7 @@
   },
   "devDependencies": {
     "@angular/build": "^19.0.0",
-    "@angular/cli": "^19.0.0",
+    "@angular/cli": "^21.1.2",
     "@angular/compiler-cli": "^19.0.0",
     "@ngneat/query-devtools": "^2.0.0",
     "@tanstack/query-devtools": "^5.58.0",
